@@ -16,7 +16,7 @@ type: "about"
 -->
 
 {% raw %}
-<div class="status-item" style="text-align: center; margin-top: 10px;">
+<div class="status-item" style="text-align: center; margin-top: 10px; display: none;">
     <a href="https://info.flagcounter.com/lSQF"><img src="https://s05.flagcounter.com/map/lSQF/size_m/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
 </div>
 {% endraw %}
