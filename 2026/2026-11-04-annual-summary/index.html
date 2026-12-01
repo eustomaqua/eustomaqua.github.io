@@ -15,7 +15,7 @@
 
 
 
-<title>HPC 集群 +Slurm 使用 | Aqua Eustoma</title>
+<title>随便写写 | Aqua Eustoma</title>
 
 
 
@@ -81,8 +81,6 @@
                 
                     <a class="menu-item" href="/tags">Tags</a>
                 
-                    <a class="menu-item" href="/about">About</a>
-                
                 <input id="switch_default" type="checkbox" class="switch_default">
                 <label for="switch_default" class="toggleBtn"></label>
             </div>
@@ -105,8 +103,6 @@
                     <a class="menu-item" href="/categories">Categories</a>
                 
                     <a class="menu-item" href="/tags">Tags</a>
-                
-                    <a class="menu-item" href="/about">About</a>
                 
             </div>
         </div>
@@ -134,7 +130,7 @@
     
     <article class="post-wrap">
         <header class="post-header">
-            <h1 class="post-title">HPC 集群 +Slurm 使用</h1>
+            <h1 class="post-title">随便写写</h1>
             
                 <div class="post-meta">
                     
@@ -142,7 +138,7 @@
                     <!--
                     
                         <span class="post-time">
-                        Date: <a href="#">November 4, 2026&nbsp;&nbsp;0:00:00</a>
+                        Date: <a href="#">December 1, 2026&nbsp;&nbsp;0:00:00</a>
                         </span>
                     
                     -->
@@ -150,7 +146,7 @@
                         <span class="post-category">
                     Category:
                             
-                                <a href="/categories/Records/">Records</a>
+                                <a href="/categories/%E6%AD%A4%E5%8E%BB%E7%BB%8F%E5%B9%B4/">此去经年</a>
                             
                         </span>
                     
@@ -158,9 +154,9 @@
                     <span class="post-time">
                         / &nbsp;
                         <i class="fas fa-calendar-check"></i>
-                        Date: <a href="#">November 4, 2026&nbsp;</a>
+                        Date: <a href="#">December 1, 2026&nbsp;</a>
                         <i class="far fa-clock"></i>
-                        3 min
+                        1 min
                     </span>
 
                 </div>
@@ -171,14 +167,7 @@
             <!-- 随便写写 似此星辰 | 这类集群-->
 
 
-<p>Slurm 是运行在 Linux 集群上的开源资源管理与作业调度软件。集群是由多台服务器&#x2F;节点通过网络连接组成的硬件与基础系统，用来共同完成计算或存储任务；Slurm 就像安装在集群上的“大管家&#x2F;调度员”，负责把算力分配给不同用户和任务。</p>
-<p>Slurm 常用命令</p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">squeue -u &lt;username&gt;</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">sacct           <span class="comment"># 查看已完成或运行中作业的历史与资源记账信息</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">sinfo</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">sbatch job.sh</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">scancel &lt;job-id&gt;       <span class="comment"># 取消指定作业</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">scancel -u &lt;username&gt;  <span class="comment"># 取消当前用户所有作业</span></span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="comment"># 申请计算资源并启动交互式 Shell</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">salloc -N 1 -n 4 --gres=gpu:1  <span class="comment"># 申请1个节点 4块cpu核心 1块gpu</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="comment"># 在分配的资源上直接运行命令或并行任务（常用于交互式调试或sbatch脚本内部）</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">srun --pty bash       <span class="comment"># 直接进入交互式终端</span></span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">srun python train.py  <span class="comment"># 在已分配资源中运行程序</span></span></span><br></pre></td></tr></table></figure>
-
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>计算集群 (又称计算机集群, computer cluster) 是将多台独立的计算机或服务器通过高速网络连接，由统一软件调度协同工作的系统。对外而言，它能像一台单一的高性能计算机一样运行和提供服务，通常比性能或可用性相当的单台计算机更具成本效益。其主要类型包括</p>
-<p>• 高性能计算（HPC）集群：将算力集中用于大规模并行计算，常见于科学仿真和模型训练。<br>• 高可用性（HA）集群：通过冗余和故障转移机制减少宕机时间，保障服务持续运行。<br>• 负载均衡集群：将大量并发访问或请求分散到多个节点，避免单点过载</p>
+<p>有时候我觉得自己有点越来越像机器人了。像Sheldon的daily routine，生活似乎可以容易得多，如果早知将要发生什么。可惜我终究不是个J人。<br>那天周日我在家躺着，晚上才出去觅食，但老去的那家披萨要关门了，我就随便进了个日食店，也不知是那家真的不好吃还是可能有什么问题，晚上洗澡时候觉得有点头晕恶心想吐，一开始我只以为还是以前那种晕堂（但也不太正常，以前晕多半是因为我没吃饭又在空气不流通的地方，这次又不是什么也没吃），赶紧洗完出来想着躺几分钟就好了，结果躺下没一会觉得有点反胃闹肚子，再进洗手间时什么都不知道再有意识睁眼时候已经躺在地上了，勉强站起来又吐了一地，我本来都想不起来有多少年没这样吐过了。吐完还得自己收拾，缓几分钟去收拾，快收完时实在忍不住那种气味了感觉又有点两眼发黑，赶紧退出来还是眼前发黑，抓住门把手才差点没跪那，回房间就扶墙走两步还是有点站不住眼前一直发黑，直接坐地上缓了几分钟不知道才好一点 冷也顾不得了。撑着又把卫生间收拾好，再把头发冲洗一遍，才发现手肘处在第一次晕倒时不知道挂在哪里皮肉划开了好大一块，我竟然没感觉到疼 还以为是脏污一直冲洗。<br>问AI说我这算是有短暂意识丧失的晕厥（这么多年我一直以为是因为空腹低血糖了，这次查了才知道更可能是低血压），只觉得当真就像电脑断电关机似的，大脑断电就意识丧失关机了，两眼发黑就像断电跳闸似的关机边缘，只不过倒地血液回流后不需要另行开机脑子自己会自动重启。这大概是这些年来最严重的一次，有连续晕倒迹象。手肘处划翻那里大概过了一两星期才结痂长好，但一直到现在仍有明显疤痕。平时亚健康没注意过，眼前发黑快栽地上的时候原来脑子里还是会闪过一丝恐惧，如果当时当地我当真死在那里，有谁会知道呢。我时常想起当年在哥哈我的狗窝，把门一关世界静音什么都可以不管，我就想静静在金窝银窝都不如的自己的狗窝里躺着。有那么两次我回家路上在五段湖那里停留，坐在湖边看夕阳渐渐西沉，偶尔一两只天鹅游过，我不知道自己在想些什么，也许什么都不想 永远离开这一切烦恼就最好了。我后来也去过几次安徒生的墓前，有次看到好多笔插在那里。上次经过肖邦心脏埋葬的教堂，当时正好不知是在做弥撒还是什么，我看到几个人跪下在胸前划十字，想起有次M吃饭前也划了十字。<br>又是十年。十年过去，当年我害怕去英国，后来我经过了10+个国家五个大洲。身如飘絮心似浮萍。长恨此身无所倚，有浮生如寄，无可如何。</p>
 
         </div>
 
@@ -210,7 +199,7 @@
         <section class="post-nav">
             
             
-            <a class="next" rel="next" href="/2026/2026-07-17-overseas-app/">当地生活APP</a>
+            <a class="next" rel="next" href="/2026/2026-12-01-slurm-cluster/">HPC 集群 +Slurm 使用</a>
             
         </section>
 
@@ -226,6 +215,10 @@
         -->
 
         <span>© eustomaqua | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span> 
+        <div class="status-item" style="text-align: center; margin-top: 10px; display: none;">
+            <a target="_blank" rel="noopener" href="https://info.flagcounter.com/lSQF"><img src="https://s05.flagcounter.com/map/lSQF/size_m/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
+        </div>
+
         <!--
         <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
         <span class="post-meta-divider">|</span>
